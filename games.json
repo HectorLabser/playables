@@ -5,43 +5,94 @@
   },
   "games": [
     {
-      "id": "ejemplo-1",
-      "title": "[Juego de ejemplo 1]",
-      "summary": "[Resumen de dos o tres frases: de qué va, cómo se juega y qué lo hace especial.]",
-      "description": "[Descripción larga para la ficha. Un párrafo por bloque; deja una línea en blanco para separar párrafos.]",
+      "id": "villaclaro",
+      "title": "Villaclaro: la Niebla del Norte",
+      "summary": "La niebla ha vuelto y el amuleto que la frenaba está roto en tres. Un RPG por turnos en 3D con alma de clásico: coge la espada, sal del pueblo y devuelve la luz al norte.",
+      "description": "Otra mañana gris en Villaclaro. La niebla del norte ha vuelto a tapar el cielo y los monstruos andan despiertos. El Amuleto del Alba, lo único que la mantenía a raya, se ha partido en tres, y en este pueblo las rodillas más jóvenes son las tuyas.\n\nCruza praderas, bosques, la vieja mina y el Castillo de la Niebla en combates por turnos de los de siempre: hechizos, objetos, estados alterados y debilidades que conviene descubrir antes de que te descubran a ti. Cada jefe tiene su truco, y no vale ir a lo loco.\n\nPor el camino, tiendas, cofres y posadas que no cuestan nada, criaturas que pelean a tu lado, misiones secundarias en los tablones de cada aldea y un bestiario que se llena de cromos según conoces a los monstruos. Y cuando creas que se acaba, la caravana te espera para llevarte mucho más lejos.\n\nDificultad Fácil o Normal, textos grandes, teclas reasignables y velocidad de combate a tu gusto. Se juega con teclado, ratón o el dedo, también en el móvil en apaisado.",
       "engine": "Godot 4",
-      "platforms": ["Navegador", "Móvil"],
+      "platforms": [
+        "Navegador",
+        "Móvil"
+      ],
       "players": "1",
-      "version": "0.1",
-      "authors": ["[Nombre 1]", "[Nombre 2]"],
-      "tags": [],
-      "playUrl": "https://example.com/juego-1/",
+      "version": "3.10.0",
+      "tags": [
+        "RPG",
+        "Por turnos",
+        "3D"
+      ],
+      "playUrl": "https://apergas.github.io/rpg-turnos/",
       "repoUrl": "",
       "cover": "",
-      "screenshots": [],
+      "screenshots": [
+        "img/villaclaro/1.jpg",
+        "img/villaclaro/2.jpg",
+        "img/villaclaro/3.jpg"
+      ],
       "controls": [
-        { "key": "WASD", "action": "[Moverse]" },
-        { "key": "E", "action": "[Interactuar]" }
+        {
+          "key": "WASD / flechas",
+          "action": "Moverse"
+        },
+        {
+          "key": "Enter / Espacio / E",
+          "action": "Aceptar"
+        },
+        {
+          "key": "Esc / Q / X",
+          "action": "Cancelar"
+        },
+        {
+          "key": "P",
+          "action": "Pausa"
+        }
       ],
       "addedAt": "2026-12-13"
     },
     {
-      "id": "ejemplo-2",
-      "title": "[Juego de ejemplo 2]",
-      "summary": "[Resumen de dos o tres frases.]",
-      "description": "[Descripción larga para la ficha.]",
-      "engine": "Phaser",
-      "platforms": ["Navegador"],
+      "id": "plop",
+      "title": "¡Plop!",
+      "summary": "Deja caer criaturas en el tarro y junta dos iguales para que se fundan en algo más grande. De la Gota de rocío al Dragón pequeño, sin que el tarro rebose.",
+      "description": "Suelta una criatura, mira cómo rueda y espera el ¡plop!: dos iguales que se tocan se funden en la siguiente de la cadena. Ocho criaturas, de la diminuta Gota de rocío al Dragón pequeño, y si juntas dos dragones desaparecen en un destello que vale 500 puntos.\n\nEncadena fusiones seguidas para multiplicar los puntos hasta ×3, pero vigila la línea roja: si una criatura se queda tres segundos por encima, el tarro rebosa y se acabó.\n\nCuando se pone feo, tira de ayudas: «Romper» quita del tarro la criatura que toques y «Cambiar» cambia la que espera por la siguiente. Se ganan jugando bien.\n\nTu récord, el tarro a medias y el bestiario de criaturas descubiertas se guardan solos. Pensado para el móvil en vertical y se instala con su icono, aunque en el ordenador se juega igual de bien con el ratón o el teclado.",
+      "engine": "Godot 4",
+      "platforms": [
+        "Navegador",
+        "Móvil"
+      ],
       "players": "1",
-      "version": "1.0",
-      "authors": ["[Nombre 1]"],
-      "tags": [],
-      "playUrl": "https://example.com/juego-2/",
+      "version": "0.3.0",
+      "tags": [
+        "Puzle",
+        "Fusión",
+        "Casual"
+      ],
+      "playUrl": "https://apergas.github.io/juego-fusion/",
       "repoUrl": "",
       "cover": "",
-      "screenshots": [],
-      "controls": [],
-      "addedAt": "2026-12-12"
+      "screenshots": [
+        "img/plop/1.jpg",
+        "img/plop/2.jpg",
+        "img/plop/3.jpg"
+      ],
+      "controls": [
+        {
+          "key": "Tocar y arrastrar",
+          "action": "Apuntar y soltar"
+        },
+        {
+          "key": "Ratón",
+          "action": "Apuntar y soltar"
+        },
+        {
+          "key": "A/D o flechas",
+          "action": "Apuntar"
+        },
+        {
+          "key": "Espacio",
+          "action": "Soltar"
+        }
+      ],
+      "addedAt": "2026-12-13"
     }
   ]
 }
