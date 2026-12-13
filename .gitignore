@@ -1,3 +1,7 @@
 .DS_Store
 Thumbs.db
 node_modules/
+
+# Herramientas locales
+.gitattributes
+graphify-out/
