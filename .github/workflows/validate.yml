@@ -1,0 +1,15 @@
+name: Validar games.json
+on:
+  push:
+    paths: ['games.json', 'img/**', 'scripts/validate.mjs', '.github/workflows/validate.yml']
+  pull_request:
+    paths: ['games.json', 'img/**', 'scripts/validate.mjs', '.github/workflows/validate.yml']
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validate.mjs
