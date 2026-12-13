@@ -1,0 +1,49 @@
+{
+  "studio": {
+    "name": "Playables",
+    "tagline": "[Una frase sobre vosotros.] Todos se juegan directamente en el navegador.",
+    "credits": "Juegos hechos por [vuestros nombres]",
+    "github": "https://github.com/"
+  },
+  "games": [
+    {
+      "id": "ejemplo-1",
+      "title": "[Juego de ejemplo 1]",
+      "summary": "[Resumen de dos o tres frases: de qué va, cómo se juega y qué lo hace especial.]",
+      "description": "[Descripción larga para la ficha. Un párrafo por bloque; deja una línea en blanco para separar párrafos.]",
+      "engine": "Godot 4",
+      "platforms": ["Navegador", "Móvil"],
+      "players": "1",
+      "version": "0.1",
+      "authors": ["[Nombre 1]", "[Nombre 2]"],
+      "tags": [],
+      "playUrl": "https://example.com/juego-1/",
+      "repoUrl": "",
+      "cover": "",
+      "screenshots": [],
+      "controls": [
+        { "key": "WASD", "action": "[Moverse]" },
+        { "key": "E", "action": "[Interactuar]" }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "ejemplo-2",
+      "title": "[Juego de ejemplo 2]",
+      "summary": "[Resumen de dos o tres frases.]",
+      "description": "[Descripción larga para la ficha.]",
+      "engine": "Phaser",
+      "platforms": ["Navegador"],
+      "players": "1",
+      "version": "1.0",
+      "authors": ["[Nombre 1]"],
+      "tags": [],
+      "playUrl": "https://example.com/juego-2/",
+      "repoUrl": "",
+      "cover": "",
+      "screenshots": [],
+      "controls": [],
+      "addedAt": "2026-12-12"
+    }
+  ]
+}
