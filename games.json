@@ -1,7 +1,6 @@
 {
   "studio": {
-    "name": "Playables",
-    "github": "https://github.com/"
+    "name": "Playables"
   },
   "games": [
     {
@@ -90,6 +89,51 @@
         {
           "key": "Espacio",
           "action": "Soltar"
+        }
+      ],
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "farming",
+      "title": "Farming",
+      "summary": "Tala el bosque, levanta tu aldea y entrena a un héroe para la arena. Un juego tranquilo de recoger y construir, con peleas automáticas para cuando te pique el gusanillo.",
+      "description": "Empiezas con un hacha, un pico y un bosque entero por delante. Toca un árbol y tu personaje va, se coloca y tala solo; toca una roca y saca piedra. Con la madera levantas casas, y con un poco más, el Taller, la Herrería, la Armería y la Torre de magia.\n\nLa aldea no es solo para mirarla: cada edificio abre algo nuevo para tu héroe. Compra la Espada corta, mejora la armadura, aprende habilidades y cambia el hacha por una de hierro para talar más rápido.\n\nCuando estés listo, baja a la arena. Bandidos, lobos, osos y bárbaros te esperan en peleas automáticas, cada vez más duras, que pagan en oro y maná para seguir creciendo. Y si pierdes, no pasa nada: vuelves a la aldea, te pones más fuerte y lo intentas otra vez.\n\nDieciocho misiones en dos caminos, el de la aldea y el del héroe, te van guiando hasta enfrentarte al Jefe bárbaro y convertirte en campeón de la arena. Arte pixel art de la Liberated Pixel Cup y controles de un solo toque o clic, igual en el ordenador que en el móvil.",
+      "engine": "Flutter + Flame",
+      "platforms": [
+        "Navegador",
+        "Móvil"
+      ],
+      "players": "1",
+      "version": "0.1.0",
+      "tags": [
+        "Construcción",
+        "Recolección",
+        "Arena"
+      ],
+      "playUrl": "https://apergas.github.io/phaser-example/",
+      "repoUrl": "",
+      "cover": "",
+      "screenshots": [
+        "img/farming/1.jpg",
+        "img/farming/2.jpg",
+        "img/farming/3.jpg"
+      ],
+      "controls": [
+        {
+          "key": "Tocar / clic en un árbol o roca",
+          "action": "Talar o picar"
+        },
+        {
+          "key": "Construir",
+          "action": "Elegir y colocar un edificio"
+        },
+        {
+          "key": "Héroe / Taller",
+          "action": "Equipo, habilidades y mejoras"
+        },
+        {
+          "key": "Arena",
+          "action": "Pelear por oro y maná"
         }
       ],
       "addedAt": "2026-12-13"

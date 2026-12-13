@@ -62,15 +62,12 @@ const Playables = (() => {
     return data;
   }
 
-  // Rellena los textos de marca (nombre, frase, créditos) y el enlace a GitHub.
+  // Rellena los textos de marca (el nombre).
   function applyStudio(studio = {}) {
     document.querySelectorAll('[data-studio]').forEach((node) => {
       const value = studio[node.dataset.studio];
       if (typeof value === 'string' && value.trim()) node.textContent = value;
     });
-    const gh = document.getElementById('github-link');
-    const url = safeUrl(studio.github);
-    if (gh && url) gh.href = url;
   }
 
   // Más recientes primero.

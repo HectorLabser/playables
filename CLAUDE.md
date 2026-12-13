@@ -15,12 +15,12 @@ There are no tests, linter or build. `.github/workflows/validate.yml` runs the v
 
 ## Architecture
 
-- `games.json` is the single source of data: a `studio` object (name, github) and a `games` list. Field reference and rules are in README.md ("Campos de cada juego"); `scripts/validate.mjs` enforces them (required fields, `id` as kebab-case and unique, http(s) URLs, `addedAt` as `AAAA-MM-DD`, list fields are arrays, local image paths must exist under the repo and may not contain `..`).
+- `games.json` is the single source of data: a `studio` object (name) and a `games` list. Field reference and rules are in README.md ("Campos de cada juego"); `scripts/validate.mjs` enforces them (required fields, `id` as kebab-case and unique, http(s) URLs, `addedAt` as `AAAA-MM-DD`, list fields are arrays, local image paths must exist under the repo and may not contain `..`).
 - Two pages, both fully rendered client-side from `games.json`:
   - `index.html` + `js/index.js`: the list, sorted newest `addedAt` first, showing the first two screenshots per game.
   - `juego.html?id=<id>` + `js/juego.js`: one detail page for every game (gallery, paragraphs split on blank lines, controls).
 - `js/common.js` defines the global `Playables` (IIFE) with the shared helpers both pages destructure: `el`, `safeUrl`, `shot`, `loadData`, `applyStudio`, `sortGames`, etc. It must load before the page script.
-- Studio branding is filled into any element with `data-studio="<key>"` and the `#github-link` anchor by `applyStudio`.
+- Studio branding is filled into any element with `data-studio="<key>"` by `applyStudio`.
 - Screenshots live in `img/<id>/1.jpg, 2.jpg...`; `cover` is the fallback when there are none.
 
 ## Conventions that matter
