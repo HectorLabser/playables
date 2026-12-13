@@ -1,8 +1,7 @@
 {
   "studio": {
     "name": "Playables",
-    "tagline": "[Una frase sobre vosotros.] Todos se juegan directamente en el navegador.",
-    "credits": "Juegos hechos por [vuestros nombres]",
+    "tagline": "Todos se juegan directamente en el navegador.",
     "github": "https://github.com/"
   },
   "games": [
