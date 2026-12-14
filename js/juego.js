@@ -88,6 +88,33 @@
     return section;
   }
 
+  // Cada juego publica un version.json junto a su build (Godot y Flutter lo
+  // generan). Si se puede leer, manda sobre el "version" de games.json, que
+  // queda como respaldo; si falla, no se toca nada.
+  async function liveVersion(playUrl, aside) {
+    try {
+      const res = await fetch(new URL('version.json', new URL(playUrl, location.href)), { cache: 'no-cache' });
+      if (!res.ok) return;
+      const data = await res.json();
+      const version = typeof data.version === 'string' ? data.version.trim() : '';
+      if (!/^[\w.+-]{1,32}$/.test(version)) return;
+
+      let dd = aside.querySelector('[data-fact="version"]');
+      if (!dd) {
+        let dl = aside.querySelector('.facts');
+        if (!dl) {
+          dl = el('dl', { class: 'facts' });
+          aside.querySelector('.note')?.after(dl);
+        }
+        dd = el('dd', { 'data-fact': 'version' });
+        dl.append(el('dt', { text: 'Versión' }), dd);
+      }
+      dd.textContent = version;
+    } catch {
+      // Sin version.json o sin red: se queda la versión de games.json.
+    }
+  }
+
   function panel(game) {
     const facts = [
       ['Motor', text(game.engine)],
@@ -110,8 +137,12 @@
     }
 
     if (facts.length) {
-      aside.append(el('dl', { class: 'facts' }, facts.flatMap(([k, v]) => [el('dt', { text: k }), el('dd', { text: v })])));
+      aside.append(el('dl', { class: 'facts' }, facts.flatMap(([k, v]) => [
+        el('dt', { text: k }),
+        el('dd', { text: v, 'data-fact': k === 'Versión' ? 'version' : null }),
+      ])));
     }
+    if (playUrl) liveVersion(playUrl, aside);
 
     aside.append(el('a', { class: 'repo', href: '#opiniones', text: 'Ver opiniones ↓' }));
 

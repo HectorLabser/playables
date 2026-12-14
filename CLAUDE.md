@@ -19,6 +19,7 @@ There are no tests, linter or build. `.github/workflows/validate.yml` runs the v
 - Two pages, both fully rendered client-side from `games.json`:
   - `index.html` + `js/index.js`: the list, sorted newest `addedAt` first, showing the first two screenshots per game.
   - `juego.html?id=<id>` + `js/juego.js`: one detail page for every game (gallery, paragraphs split on blank lines, controls, and an «Opiniones» section at `#opiniones`).
+- The detail page reads the live version from `version.json` next to each game's `playUrl` (Godot and Flutter web builds publish one with a `version` field; GitHub Pages allows the cross-origin fetch). It overrides `version` from `games.json`, which stays as the fallback when the file is missing or unreachable.
 - Comments and reactions use Giscus (GitHub Discussions of `apergas/playables`, category Announcements; the giscus GitHub App must be installed on the repo). Since every detail page shares one URL, each game maps to its own discussion with `data-mapping="specific"` and `data-term=<id>`; never switch to pathname/URL mapping. The widget is an iframe, so no comment content touches our DOM.
 - `js/common.js` defines the global `Playables` (IIFE) with the shared helpers both pages destructure: `el`, `safeUrl`, `shot`, `loadData`, `applyStudio`, `sortGames`, etc. It must load before the page script.
 - Studio branding is filled into any element with `data-studio="<key>"` by `applyStudio`.
