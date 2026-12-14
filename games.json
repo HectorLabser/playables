@@ -151,7 +151,7 @@
       "playUrl": "https://pnombra.netlify.app",
       "repoUrl": "",
       "cover": "",
-      "screenshots": [],
+      "screenshots": ["img/penombra/1.jpg", "img/penombra/2.jpg", "img/penombra/3.jpg"],
       "controls": [],
       "addedAt": "2026-12-14"
     }
