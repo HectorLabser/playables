@@ -168,7 +168,7 @@
       "playUrl": "https://mean-bean-roguelite.netlify.app/",
       "repoUrl": "",
       "cover": "",
-      "screenshots": [],
+      "screenshots": ["img/mean-bean-roguelite/1.jpg", "img/mean-bean-roguelite/2.jpg", "img/mean-bean-roguelite/3.jpg"],
       "controls": [
         {"key": "← → / A D", "action": "Mover"},
         {"key": "↓ / S", "action": "Soft Drop (+1 pt)"},
