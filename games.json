@@ -136,7 +136,25 @@
           "action": "Pelear por oro y maná"
         }
       ],
-      "addedAt": "2026-12-13"
+      "addedAt": "2026-12-13",
+    },
+    {
+      "id": "penombra",
+      "title": "PENOMBRA",
+      "summary": "Metroidvania de navegador: tu camino cambia cuando pierdes y cada partida es un descenso distinto al Sagrario del Sol Negro.",
+      "description": "PENOMBRA es un Metroidvania: tu camino cambia cuando pierdes. Cada run es un descenso distinto.\n\nNadie te llevará de la mano. Cada puerta cerrada es una promesa: vuelve cuando seas más fuerte.\n\nReúne los 5 Fragmentos: con 3 despierta el Doble Salto y los 5 abren la Puerta Sellada hacia el Abismo. Al final del descenso espera KHOR, Custodio del Eclipse.\n\nSe juega en horizontal, en el navegador y sin instalar nada.",
+      "engine": "",
+      "platforms": ["Navegador", "Móvil"],
+      "players": "1",
+      "version": "v90",
+      "tags": ["Metroidvania", "Acción", "Plataformas"],
+      "playUrl": "https://pnombra.netlify.app",
+      "repoUrl": "",
+      "cover": "",
+      "screenshots": [],
+      "controls": [],
+      "addedAt": "2026-12-14"
     }
-  ]
+  ],
+  "lastUpdated": "2026-12-14"
 }
