@@ -154,6 +154,29 @@
       "screenshots": ["img/penombra/1.jpg", "img/penombra/2.jpg", "img/penombra/3.jpg"],
       "controls": [],
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "mean-bean-roguelite",
+      "title": "Mean Bean Roguelite",
+      "summary": "Encadena reacciones de 4+ frijoles, domina la gravedad independiente y rompe las reglas con reliquias.",
+      "description": "Empareja 4+ judías del mismo color para explotarlas y encadenar combos. Gana monedas, draftea reliquias y derrota a los jefes en cada run.\n\nLos jefes aparecen cada 3 rondas con reglas especiales y doble recompensa. Supera la ronda 1 para draftear tu primera reliquia.\n\nEn cada run llevas 3 cartas combo: actívalas con un clic para cambiar la partida.",
+      "engine": "",
+      "platforms": ["Navegador"],
+      "players": "1",
+      "version": "",
+      "tags": ["Roguelite", "Arcade", "Deckbuilder"],
+      "playUrl": "https://mean-bean-roguelite.netlify.app/",
+      "repoUrl": "",
+      "cover": "",
+      "screenshots": ["img/mean-bean-roguelite/1.jpg", "img/mean-bean-roguelite/2.jpg", "img/mean-bean-roguelite/3.jpg"],
+      "controls": [
+        {"key": "← → / A D", "action": "Mover"},
+        {"key": "↓ / S", "action": "Soft Drop (+1 pt)"},
+        {"key": "Espacio", "action": "Hard Drop"},
+        {"key": "Z X / ↑", "action": "Rotar 90°"},
+        {"key": "P / Esc", "action": "Pausa"}
+      ],
+      "addedAt": "2026-12-14"
     }
   ],
   "lastUpdated": "2026-12-14"
