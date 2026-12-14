@@ -109,6 +109,8 @@ a:focus-visible, button:focus-visible {
 .about h2 { margin: 0; font-family: var(--font-head); font-size: 24px; font-weight: 700; }
 .about h2 + p, .about p { margin: 0; font-size: 16px; line-height: 1.7; color: var(--muted); }
 .about .sub { margin-top: 16px; }
+.opinions { margin-top: 48px; scroll-margin-top: 24px; }
+.opinions .giscus { min-height: 120px; }
 
 .controls { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; font-size: 15px; }
 .controls li { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 10px; background: var(--panel); color: var(--muted); }

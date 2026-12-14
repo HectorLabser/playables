@@ -58,6 +58,36 @@
     return section;
   }
 
+  // Comentarios y reacciones con Giscus (Discussions del repo apergas/playables).
+  // Todas las fichas comparten URL (juego.html?id=...), así que cada juego se
+  // enlaza a su propia discusión por el id ("specific" + data-term).
+  function opinions(game) {
+    const section = el('section', { class: 'about opinions', id: 'opiniones' }, [
+      el('h2', { text: 'Opiniones' }),
+      el('p', { text: '¿Lo has jugado? Deja una reacción o un comentario. Hace falta una cuenta de GitHub.' }),
+    ]);
+    const script = el('script', {
+      src: 'https://giscus.app/client.js',
+      'data-repo': 'apergas/playables',
+      'data-repo-id': 'R_kgDOWRzJJg',
+      'data-category': 'Announcements',
+      'data-category-id': 'DIC_kwDOWRzJJs4DNbTG',
+      'data-mapping': 'specific',
+      'data-term': text(game.id),
+      'data-strict': '1',
+      'data-reactions-enabled': '1',
+      'data-emit-metadata': '0',
+      'data-input-position': 'top',
+      'data-theme': 'transparent_dark',
+      'data-lang': 'es',
+      'data-loading': 'lazy',
+      crossorigin: 'anonymous',
+      async: true,
+    });
+    section.append(el('div', { class: 'giscus' }), script);
+    return section;
+  }
+
   function panel(game) {
     const facts = [
       ['Motor', text(game.engine)],
@@ -83,6 +113,8 @@
       aside.append(el('dl', { class: 'facts' }, facts.flatMap(([k, v]) => [el('dt', { text: k }), el('dd', { text: v })])));
     }
 
+    aside.append(el('a', { class: 'repo', href: '#opiniones', text: 'Ver opiniones ↓' }));
+
     const repo = safeUrl(game.repoUrl);
     if (repo) aside.append(el('a', { class: 'repo', href: repo, target: '_blank', rel: 'noopener', text: 'Ver código en GitHub →' }));
     return aside;
@@ -107,7 +139,7 @@
     }
 
     document.title = text(game.title) + ' · ' + text((data.studio || {}).name || 'Playables');
-    const main = el('div', { class: 'detail-main' }, [...gallery(game), about(game)]);
+    const main = el('div', { class: 'detail-main' }, [...gallery(game), about(game), opinions(game)]);
     container.replaceChildren(main, panel(game));
   } catch (err) {
     console.error(err);
